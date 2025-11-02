@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.dinkes.heri.githubrequest"
+    namespace = "com.example.andriano.githubrequest"
     compileSdk = 36
 
     buildFeatures {
@@ -13,7 +13,7 @@ android {
 
 
     defaultConfig {
-        applicationId = "com.dinkes.heri.githubrequest"
+        applicationId = "com.example.andriano.githubrequest"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

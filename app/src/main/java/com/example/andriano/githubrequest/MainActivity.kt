@@ -1,9 +1,9 @@
-package com.dinkes.heri.githubrequest
+package com.example.andriano.githubrequest
 
 import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
 import android.widget.Toast
-import com.dinkes.heri.githubrequest.databinding.ActivityMainBinding
+import com.example.andriano.githubrequest.databinding.ActivityMainBinding
 import okhttp3.Call
 import okhttp3.Callback
 import okhttp3.OkHttpClient

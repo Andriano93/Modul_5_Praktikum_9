@@ -1,4 +1,4 @@
-package com.dinkes.heri.githubrequest
+package com.example.andriano.githubrequest
 
 import org.junit.Test
 
